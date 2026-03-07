@@ -8,9 +8,9 @@ const Portfolio = () => {
   const projects = [
     {
       id: 'koala',
-      title: 'Koala',
+      title: 'AI Slack Bot',
       subtitle: 'Group Conversation with AI',
-      thumbnail: 'https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=600&h=400&fit=crop',
+      thumbnail: '/images/projects/Koala-main.png',
       problem: `Conversational AI agents are commonly applied within single-user, turn-taking scenarios where the interaction is simple: when the user enters a message, the AI agent produces a response. However, the interaction dynamics are more complex within group settings. How should an agent behave in these settings?`,
       role: `I led a group of 7 engineers and researchers in a project to investigate this question, coordinating our goals, plans, and schedule. I also acted as UX designer, co-study designer, study facilitator, and co-analyst of results.
 
@@ -34,7 +34,7 @@ We began by building an AI Slackbot (named Koala) that could function as a parti
     {
       id: 'ai-code',
       title: 'AI for Code',
-      subtitle: 'Generative and Agentic AI Support for Software Engineering',
+      subtitle: 'Generative AI Support for Software Engineering',
       thumbnail: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&h=400&fit=crop',
       problem: `A large-scale survey to evaluate an internal IBM AI assistant for programmers revealed that more support for answering repository-wide questions with personalized answers was needed.`,
       role: `I was the lead designer and co-leader of a project to design and build an agentic solution for technical and user evaluation. I interviewed developers to gather stories about times when they encountered new code repositories that they had to quickly come up to speed on.
@@ -245,9 +245,16 @@ I collaborated closely with software engineering and product management to shape
           <div className="bg-white rounded shadow-sm p-8 sm:p-12 mb-12">
             <div className="flex flex-col md:flex-row gap-8 md:gap-12 items-start">
               {/* Portrait Photo */}
+              {/*
               <div className="w-56 h-72 bg-gray-200 rounded flex-shrink-0 flex items-center justify-center text-gray-500">
                 Your Photo
               </div>
+              */}
+              <img 
+                src="/images/about/Stephanie-BioPic.png"
+                alt="Stephanie Houde"
+                className="w-56 h-72 object-cover rounded flex-shrink-0"
+              />
               
               <div className="flex-1">
                 <h2 className="text-3xl font-light text-gray-900 mb-6">About Me</h2>
